@@ -54,6 +54,6 @@ facebook_combined.txt  (or facebook_combined.txt.gz)
 ## Team Information (Vietnamese)
 - **Đề tài:** Học có giám sát cho dự đoán liên kết trên Facebook Ego Networks
 - **Học viên:** Trương Vũ Hoàng Anh, Bùi Nguyễn Hoài Thương
-- **Môn học:** Thị giác máy tính
+- **Môn học:** AI
 - **Năm học:** 2025
 - **Công cụ:** Python, PyTorch, NetworkX, scikit‑learn, NumPy
