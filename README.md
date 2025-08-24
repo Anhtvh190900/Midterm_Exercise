@@ -39,11 +39,6 @@ project/
   Midterm_Exercise_AI.ipynb  # 2 cells: Train, Inference
 ```
 
-**Artifacts sinh ra**
-- `model_ann_global_state.pt`, `scaler.pkl`
-- `global_feature_map.json`, `derived_params.json`
-- `test_predictions.csv`
-
 ## Đầu ra
 - Ma trận đặc trưng đã chuẩn hóa; metric Train/Valid/Test (ROC-AUC, PR-AUC, Accuracy, Precision, Recall, F1).
 - Danh sách gợi ý **top-K**: `(node_id, p(link), hop, mutual_friends)`.
