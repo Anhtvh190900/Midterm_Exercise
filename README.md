@@ -73,5 +73,5 @@ Supervised Learning for Link Prediction in Facebook Ego Networks
 ## Team info
 - Đề tài: Supervised Learning for Link Prediction in Facebook Ego Networks
 - Học viên: Trương Vũ Hoàng Anh, Bùi Nguyễn Hoài Thương
-- Môn học: Thị giác máy tính — Năm học: 2025
+- Môn học: AI — Năm học: 2025
 - Công cụ: Python, PyTorch, scikit-learn, NetworkX, NumPy
